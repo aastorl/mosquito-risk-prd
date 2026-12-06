@@ -1,3 +1,21 @@
+# MosquitoRisk — Product Portfolio
+
+**Independent iOS product · Weather-based mosquito activity estimates · Product / Functional Analysis / QA / Delivery**
+
+**Start here:** **[Read the complete product case study](CASE_STUDY.md)**
+
+| Portfolio artifact | What it covers |
+| --- | --- |
+| **[Product case study](CASE_STUDY.md)** | Problem, MVP, scope decisions, evolution to 2.0, trade-offs, workflows, evidence and lessons |
+| [2.0 retrospective requirements](docs/REQUIREMENTS_2_0.md) | Seven functional requirements, user stories, acceptance criteria, priorities and scope |
+| [Functional analysis](docs/FUNCTIONAL_ANALYSIS.md) | User journeys, scoring precedence, geographic states, data dependencies and failure paths |
+| [QA and traceability](docs/QA_TRACEABILITY.md) | Twelve scenarios, source-vs-execution status, requirements matrix and release-readiness checklist |
+| [Published iOS app](https://apps.apple.com/us/app/mosquitorisk/id6751351628) | Public product listing |
+
+**Documentation note:** The case study and 2.0 supporting artifacts are retrospective and based on an audited working copy. They do not claim unverified test execution, commercial metrics or distribution of the exact audited build. The **original 1.1.1 PRD is preserved below** as historical documentation; its original status and version reflect the time it was written.
+
+---
+
 # MosquitoRisk - Product Requirements Document
 
 ## Document Overview
