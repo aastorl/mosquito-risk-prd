@@ -173,7 +173,7 @@ I mapped the seven requirements to **12 documented QA scenarios**, including exi
 
 **Execution status:** no test-result bundle or completed device/integration UAT evidence was available for this audit. The matrix is a **validation plan and source-level traceability artifact**, not a claim of 12 passed tests.
 
-The [release-readiness checklist](docs/QA_TRACEABILITY.md#release-readiness-checklist) specifies the evidence that should accompany a promoted build: app and proxy revisions, test results, supported OS/device coverage, known issues and distribution verification.
+The [release-readiness checklist](docs/QA_TRACEABILITY.md#6-release-readiness-checklist) specifies the evidence that should accompany a promoted build: app and proxy revisions, test results, supported OS/device coverage, known issues and distribution verification.
 
 ## 7. Delivery timeline and evidence boundaries
 
