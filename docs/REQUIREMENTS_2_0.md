@@ -70,7 +70,7 @@ A lower reading resets the in-memory episode. A cooldown does not imply a schedu
 2. Apply **recent rainfall** adjustment.
 3. Apply **wind** adjustment **last**; wind of at least 35 km/h forces Low.
 
-The exact threshold table and boundary examples are in [Functional analysis](FUNCTIONAL_ANALYSIS.md#scoring-rules).
+The exact threshold table and boundary examples are in [Functional analysis](FUNCTIONAL_ANALYSIS.md#5-scoring-rules).
 
 ### Geographic interpretation
 
