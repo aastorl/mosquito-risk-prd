@@ -12,7 +12,7 @@
 | [QA and traceability](docs/QA_TRACEABILITY.md) | Twelve scenarios, source-vs-execution status, requirements matrix and release-readiness checklist |
 | [Published iOS app](https://apps.apple.com/us/app/mosquitorisk/id6751351628) | Public product listing |
 
-**Documentation note:** The case study and 2.0 supporting artifacts are retrospective and based on an audited working copy. They do not claim unverified test execution, commercial metrics or distribution of the exact audited build. The **original 1.1.1 PRD is preserved below** as historical documentation; its original status and version reflect the time it was written.
+**Documentation note:** The case study and 2.0 supporting artifacts are retrospective and based on an audited working copy. They do not claim unverified test execution, commercial metrics or distribution of the exact audited build. The **1.1.1 PRD remains below** as historical documentation; its scope and version reflect the time it was written, while the status line reflects the product's current publication status.
 
 ---
 
@@ -22,7 +22,7 @@
 
 **Product Name:** MosquitoRisk  
 **Platform:** iOS  
-**Status:** Portfolio / Prototype (active development)  
+**Status:** Published on the App Store / Active development (current product status; this PRD documents v1.1.1)  
 **Version:** 1.1.1  
 **Date:** May 2026  
 **Author:** Astor Ludueña  
